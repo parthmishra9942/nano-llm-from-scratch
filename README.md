@@ -7,6 +7,11 @@
 
 A production-grade, educational decoder-only **Transformer Language Model built from first principles in pure NumPy and Python**. Features a custom Byte-Pair Encoding (BPE) tokenizer, Rotary Position Embeddings (RoPE), RMSNorm, SwiGLU activations, and an autoregressive generation engine with Key-Value (KV) Caching.
 
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Portfolio Showcase" width="100%" style="border-radius: 10px;">
+</p>
+
 ---
 
 ## 🏛️ Architecture Overview
