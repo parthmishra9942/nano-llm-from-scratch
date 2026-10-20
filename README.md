@@ -98,11 +98,11 @@ print(output)
 ## 🎯 Interview Deep Dive (Talking Points)
 
 1. **Why RoPE instead of Learned Positional Embeddings?**  
-   *Learned embeddings degrade on sequence lengths beyond training context. Rotary Position Embeddings inject position as an orthogonal complex rotation into Query and Key vectors ($q \cdot k = 	ext{Re}(q_m k_n^*)$), enabling relative distance preservation across arbitrary sequence lengths.*
+   *Learned embeddings degrade on sequence lengths beyond training context. Rotary Position Embeddings inject position as an orthogonal complex rotation into Query and Key vectors ($q \cdot k = \text{Re}(q_m k_n^*)$), enabling relative distance preservation across arbitrary sequence lengths.*
 2. **Why SwiGLU over GELU?**  
-   *SwiGLU introduces a bilinear gating mechanism ($	ext{Swish}(x W_1) \otimes (x W_3) W_2$) that allows gradient flow through the linear component even when the activation is saturated, leading to faster training convergence.*
+   *SwiGLU introduces a bilinear gating mechanism ($\text{Swish}(x W_1) \otimes (x W_3) W_2$) that allows gradient flow through the linear component even when the activation is saturated, leading to faster training convergence.*
 3. **KV-Cache Memory Footprint:**  
-   *During generation, past keys and values are retained in memory. The memory footprint per layer is $2 	imes B 	imes S 	imes D 	imes 	ext{sizeof(float32)}$, avoiding re-computing attention scores over previous tokens.*
+   *During generation, past keys and values are retained in memory. The memory footprint per layer is $2 \times B \times S \times D \times \text{sizeof(float32)}$, avoiding re-computing attention scores over previous tokens.*
 
 ---
 
